@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10104b">
+<meta name="description" content="RongCode — Color • Code • Create. Explore colors, identify HEX and RGB codes, and create beautiful palettes.">
+<title>RongCode – App details</title>
+<style>
+:root{--bg:#f6f7fb;--surface:#fff;--ink:#202124;--muted:#687078;--line:#e5e7eb;--blue:#6750e8;--purple:#8b35ed;--green:#188038}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,Roboto,"Segoe UI",Arial,sans-serif}
+.topbar{height:66px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 max(22px,calc((100% - 1080px)/2));gap:12px;position:sticky;top:0;z-index:5}
+.brandmark{width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,#5b12db,#123ee8);color:#ffca28;display:grid;place-items:center;font-weight:900;font-size:22px}.brandname{font-size:20px;font-weight:650;letter-spacing:-.4px}.brandname span{color:#6d45df}.storelabel{margin-left:10px;color:#687078;font-size:14px}
+.wrap{max-width:1000px;margin:34px auto;padding:0 22px}.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;margin-bottom:18px;box-shadow:0 2px 10px #17255408}
+.hero{display:grid;grid-template-columns:112px 1fr;gap:22px;align-items:center}.appicon{width:112px;height:112px;border-radius:25px;object-fit:cover;box-shadow:0 5px 18px #25115c25}.title{font-size:29px;line-height:1.2;margin:0 0 5px;font-weight:700;letter-spacing:-.7px}.developer{color:#5f46cb;font-weight:600;text-decoration:none}.tagline{color:var(--muted);margin-top:5px}.stats{display:flex;align-items:stretch;margin:27px 0 22px;max-width:650px}.stat{flex:1;text-align:center;padding:0 12px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font-size:17px;font-weight:650}.stat small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.stat .star{color:#188038}
+.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.install{border:0;border-radius:9px;background:#0b57d0;color:white;padding:13px 34px;font-weight:650;font-size:15px;cursor:pointer;min-width:190px}.install:hover{background:#0847ad}.share{border:1px solid #c9cbd1;background:#fff;border-radius:9px;padding:12px 18px;color:#315db5;font-weight:600;cursor:pointer}.hint{font-size:12px;color:var(--muted);margin-top:10px}
+h2{font-size:20px;margin:0 0 17px;letter-spacing:-.25px}.section-head{display:flex;justify-content:space-between;align-items:center}.section-head span{font-size:12px;color:var(--muted)}
+.video{width:100%;max-height:560px;background:#080817;border-radius:14px;display:block}.gallery{display:flex;gap:14px;overflow-x:auto;padding:2px 2px 12px;scroll-snap-type:x mandatory}.gallery img{height:430px;width:auto;max-width:245px;object-fit:cover;border-radius:15px;border:1px solid var(--line);scroll-snap-align:start;background:#eee}
+.description{color:#3c4043;white-space:pre-line}.featuregrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}.feature{background:#f7f6ff;border:1px solid #ebe7ff;border-radius:12px;padding:14px}.feature b{display:block;margin-bottom:3px}.feature span{font-size:13px;color:#606477}
+.info{width:100%;border-collapse:collapse}.info td{padding:12px 3px;border-bottom:1px solid var(--line);vertical-align:top}.info td:first-child{color:var(--muted);width:42%}.info tr:last-child td{border:0}
+.notice{font-size:13px;color:#6a5a20;background:#fff8df;border:1px solid #f3e6b6;border-radius:12px;padding:12px 14px;margin-top:15px}
+footer{text-align:center;color:#858b93;font-size:13px;padding:20px 10px 38px}
+@media(max-width:640px){.topbar{height:58px;padding:0 16px}.storelabel{font-size:12px}.wrap{margin:18px auto;padding:0 12px}.card{padding:18px;border-radius:16px}.hero{grid-template-columns:82px 1fr;gap:14px}.appicon{width:82px;height:82px;border-radius:19px}.title{font-size:23px}.stats{margin:23px -6px 20px}.stat{padding:0 5px}.stat strong{font-size:15px}.stat small{font-size:10px}.install{flex:1;min-width:0}.gallery img{height:390px;max-width:220px}.featuregrid{grid-template-columns:1fr}.card h2{font-size:19px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brandmark">R</div><div class="brandname">Rong<span>Code</span></div><div class="storelabel">App details</div></header>
+<main class="wrap">
+<section class="card">
+  <div class="hero">
+    <img class="appicon" src="assets/app-icon.jpg" alt="RongCode app icon">
+    <div><h1 class="title">RongCode</h1><a class="developer" href="#developer">Rashed developer</a><div class="tagline">Color • Code • Create</div></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><strong class="star">★ <span id="rating">—</span></strong><small>Rating</small></div>
+    <div class="stat"><strong id="downloads">—</strong><small>Downloads</small></div>
+    <div class="stat"><strong id="appSize">—</strong><small>App size</small></div>
+    <div class="stat"><strong id="version">—</strong><small>Version</small></div>
+  </div>
+  <div class="actions"><button class="install" id="downloadBtn">↓ &nbsp; Install</button><button class="share" id="shareBtn">Share</button></div>
+  <div class="hint">Android app · APK download</div>
+  <div class="notice">App rating, download count, APK size, version and download link will appear here after you add the real app details below.</div>
+</section>
+
+<section class="card">
+  <div class="section-head"><h2>Preview video</h2><span>App walkthrough</span></div>
+  <video class="video" controls playsinline preload="metadata" poster="assets/home.jpg">
+    <source src="assets/rongcode-demo.mp4" type="video/mp4">
+    Your browser does not support video playback.
+  </video>
+</section>
+
+<section class="card">
+  <div class="section-head"><h2>Screenshots</h2><span>Explore the app</span></div>
+  <div class="gallery">
+    <img src="assets/home.jpg" alt="RongCode home screen">
+    <img src="assets/color-library.jpg" alt="RongCode color library">
+    <img src="assets/color-finder.jpg" alt="RongCode color finder">
+    <img src="assets/settings.jpg" alt="RongCode settings">
+    <img src="assets/splash.jpg" alt="RongCode splash screen">
+  </div>
+</section>
+
+<section class="card">
+  <h2>About this app</h2>
+  <div class="description">RongCode is your creative companion for exploring colors and working with color codes.
+
+Discover a collection of colors, search by color name or code, identify a color using HEX, RGB or a color name, and copy useful color values with ease.
+
+Create your own color palettes, explore premium color collections and make beautiful gradients — all in one place.</div>
+  <div class="featuregrid">
+    <div class="feature"><b>Color Library</b><span>Explore and search a collection of colors.</span></div>
+    <div class="feature"><b>Color Finder</b><span>Identify colors using HEX, RGB or a color name.</span></div>
+    <div class="feature"><b>Palette Generator</b><span>Create your own color palettes.</span></div>
+    <div class="feature"><b>Premium Colors</b><span>Explore curated color collections.</span></div>
+    <div class="feature"><b>Gradient Maker</b><span>Create beautiful gradients.</span></div>
+    <div class="feature"><b>Color History</b><span>Keep track of copied colors.</span></div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>What's new</h2>
+  <p class="description" id="whatsNew">Add your latest update notes here.</p>
+</section>
+
+<section class="card">
+  <h2>App information</h2>
+  <table class="info">
+    <tr><td>App name</td><td>RongCode</td></tr>
+    <tr><td>Developer</td><td id="developer">Rashed developer</td></tr>
+    <tr><td>Category</td><td>Tools / Design</td></tr>
+    <tr><td>Version</td><td id="versionInfo">Not provided</td></tr>
+    <tr><td>App size</td><td id="sizeInfo">Not provided</td></tr>
+    <tr><td>Android requirement</td><td id="androidInfo">Not provided</td></tr>
+    <tr><td>Package name</td><td id="packageInfo">Not provided</td></tr>
+    <tr><td>Privacy policy</td><td><a id="privacyLink" href="#" target="_blank" rel="noopener">Add privacy policy URL</a></td></tr>
+  </table>
+</section>
+<footer>© <span id="year"></span> RongCode · Color • Code • Create<br>Developed by Rashed developer</footer>
+</main>
+<script>
+/* EDIT THESE VALUES when your APK and app information are ready. */
+const APP = {
+  apkUrl: "",             // Example: https://username.github.io/rongcode-download/app/RongCode.apk
+  rating: "",             // Example: "4.8"
+  downloads: "",          // Example: "1K+"
+  size: "",               // Example: "18 MB"
+  version: "",            // Example: "1.0.0"
+  android: "",            // Example: "Android 6.0+"
+  packageName: "",        // Your actual Android package name
+  privacyUrl: "",         // Your privacy policy page URL
+  whatsNew: "Add your latest update notes here."
+};
+const set=(id,value,fallback="—")=>{document.getElementById(id).textContent=value||fallback};
+set("rating",APP.rating); set("downloads",APP.downloads); set("appSize",APP.size);
+set("version",APP.version); set("versionInfo",APP.version,"Not provided");
+set("sizeInfo",APP.size,"Not provided"); set("androidInfo",APP.android,"Not provided");
+set("packageInfo",APP.packageName,"Not provided"); set("whatsNew",APP.whatsNew);
+if(APP.privacyUrl){const a=document.getElementById("privacyLink");a.href=APP.privacyUrl;a.textContent="View privacy policy"}
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("downloadBtn").addEventListener("click",()=>{
+ if(APP.apkUrl){window.location.href=APP.apkUrl}
+ else {alert("The APK download link has not been added yet. Add your APK URL in the APP settings inside index.html.");}
+});
+document.getElementById("shareBtn").addEventListener("click",async()=>{
+ const data={title:"RongCode",text:"RongCode — Color • Code • Create",url:location.href};
+ try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(location.href);alert("Page link copied!")}}
+ catch(e){}
+});
+</script>
+</body>
+</html>
